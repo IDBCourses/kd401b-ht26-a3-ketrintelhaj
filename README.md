@@ -1,10 +1,10 @@
 # Lighthouse report
 
-Generated 2026-12-04 10:50 UTC from commit `ad88adc`.
+Generated 2026-12-04 11:03 UTC from commit `edae80c`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
-| /index.html | 🟢 92 | 🟢 95 | 🟠 75 | 🟢 91 |
+| /index.html | 🟢 92 | 🟢 95 | 🟢 93 | 🟢 91 |
 
 🟢 90–100 good · 🟠 50–89 needs improvement · 🔴 0–49 poor
 
@@ -12,16 +12,15 @@ For full explanations and advice, download **lighthouse-html-reports** from the 
 
 ## /index.html
 
-- **Does not use HTTPS** (1 insecure request found)
 - **First Contentful Paint** (2.6 s)
 - **Largest Contentful Paint** (2.8 s)
 - **Browser errors were logged to the console**
 - **Serves images with low resolution**
-- **Largest Contentful Paint element** (2,760 ms)
+- **Largest Contentful Paint element** (2,750 ms)
 - **Image elements do not have explicit `width` and `height`**
 - **Preload Largest Contentful Paint image** (Est savings of 750 ms)
 - **Background and foreground colors do not have a sufficient contrast ratio.**
-- **Eliminate render-blocking resources** (Est savings of 1,610 ms)
+- **Eliminate render-blocking resources** (Est savings of 1,710 ms)
 - **Document does not have a meta description**
 - **LCP request discovery**
 - **Network dependency tree**
