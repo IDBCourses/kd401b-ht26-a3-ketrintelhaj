@@ -31,17 +31,3 @@
   --color-heading: var(--color-primary-200);
   --color-accent: var(--color-accent-300);
 }
-
-body {
-  background-color: var(--color-bg);
-  color: var(--color-text);
-}
-
-h1,
-h2,
-h3 {
-  color: var(--color-heading);
-}
-a {
-  color: var(--color-accent);
-}

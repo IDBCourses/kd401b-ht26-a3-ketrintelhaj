@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
 :root {
   /* primary- green*/
   --color-primary-200: #f0f5f3;
@@ -24,18 +25,60 @@
   --color-neutral-700: #827b85;
   --color-neutral-800: #585563;
 
-  /* Main colour*/
+  /* Main colours - Light mode */
   --color-bg: var(--color-neutral-200);
-  --color-text: var(--color-neutral-800);
+  --color-text: var(--color-neutral-700);
   --color-heading: var(--color-primary-800);
   --color-accent: var(--color-accent-700);
+
+  /* Body */
+  --font-body: "Inter", sans-serif;
+  --size-body: 1rem;
+  --weight-body: 400;
+  --line-body: 1.6;
+  --spacing-body: 0;
+
+  /* Caption  */
+  --font-caption: "Inter", sans-serif;
+  --size-caption: 0.875rem;
+  --weight-caption: 400;
+  --line-caption: 1.4;
+  --spacing-caption: 0.1rem;
 }
 
 body {
   background-color: var(--color-bg);
   color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(---size-body);
+  font-weight: var(--weight-body);
+  line-height: var(--line-body);
+  letter-spacing: var(--spacing-body);
 }
 
+h1 {
+  font-family: var(--font-h1);
+  font-size: var(--size-h1);
+  font-weight: var(--weight-h1);
+  line-height: var(--line-h1);
+  letter-spacing: var(--spacing-h1);
+}
+
+h2 {
+  font-family: var(--font-h2);
+  font-size: var(--size-h2);
+  font-weight: var(--weight-h2);
+  line-height: var(--height-h2);
+  letter-spacing: var(--spacing-h2);
+}
+
+h3 {
+  font-family: var(--font-h3);
+  font-size: var(--size-h3);
+  font-weight: var(--weight-h3);
+  line-height: var(--height-h3);
+  letter-spacing: var(--spacing-h3);
+}
 h1,
 h2,
 h3 {
@@ -43,4 +86,12 @@ h3 {
 }
 a {
   color: var(--color-accent);
+}
+
+figcaption {
+  font-family: var(--font-caption);
+  font-size: var(--size-caption);
+  font-weight: var(--weight-caption);
+  line-height: var(--line-caption);
+  letter-spacing: var(--spacing-caption);
 }

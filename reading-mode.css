@@ -1,0 +1,38 @@
+:root {
+  /* reading mode typography */
+
+  /* H1 */
+  --font-h1: "Inter", sans-serif;
+  --size-h1: 2.5rem;
+  --weight-h1: 700;
+  --line-h1: 1.4;
+  --spacing-h1: 0;
+
+  /* H2 */
+  --font-h2: "Inter", sans-serif;
+  --size-h2: 2rem;
+  --weight-h2: 700;
+  --line-h2: 1.5;
+  --spacing-h2: 0;
+
+  /* H3 */
+  --font-h3: "Inter", sans-serif;
+  --size-h3: 1.5rem;
+  --weight-h3: 600;
+  --line-h3: 1.5;
+  --spacing-h3: 0;
+
+  /* Body */
+  --font-body: "Inter", sans-serif;
+  --size-body: 1.125rem;
+  --weight-body: 400;
+  --line-body: 1.8;
+  --spacing-body: 0.01em;
+
+  /* Caption */
+  --font-caption: "Inter", sans-serif;
+  --size-caption: 1rem;
+  --weight-caption: 400;
+  --line-caption: 1.6;
+  --spacing-caption: 0;
+}
