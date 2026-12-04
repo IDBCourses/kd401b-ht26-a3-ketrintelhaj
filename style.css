@@ -50,7 +50,7 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-body);
-  font-size: var(---size-body);
+  font-size: var(--size-body);
   font-weight: var(--weight-body);
   line-height: var(--line-body);
   letter-spacing: var(--spacing-body);
@@ -94,4 +94,88 @@ figcaption {
   font-weight: var(--weight-caption);
   line-height: var(--line-caption);
   letter-spacing: var(--spacing-caption);
+}
+
+/* Box model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Contact section */
+#contact {
+  margin-top: 4rem;
+  padding: 2rem;
+  background-color: var(--color-primary-200);
+  border-radius: 12px;
+}
+
+/* Contact heading */
+#contact h2 {
+  color: var(--color-primary-800);
+}
+
+/* Contact-form */
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 600px;
+}
+
+/* Form fields */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Labels */
+.form-field label {
+  font-weight: 600;
+  color: var(--color-primary-800);
+}
+
+/* inputs and textarea */
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid var(--color-primary-700);
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #333333;
+  font: inherit;
+}
+/* helper Text */
+.form-field small {
+  color: var(--color-primary-800);
+  font-size: 0.85rem;
+}
+
+/* Send button */
+#contact-form button {
+  padding: 0.9rem 1.5rem;
+  border: 2px solid var(--color-primary-800);
+  border-radius: 6px;
+  background-color: var(--color-primary-800);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Button hover */
+#contact-form button:hover {
+  background-color: var(--color-accent-800);
+  border-color: var(--color-accent-800);
+}
+
+/* Keyboard focus */
+#contact-form input:focus,
+#contact-form textarea:focus,
+#contact-form button:focus-visible {
+  outline: 3px solid var(--color-accent-800);
+  outline-offset: 3px;
 }
