@@ -2,7 +2,7 @@ const filter = document.querySelector(".project-filters");
 const projects = document.querySelectorAll(".project-card");
 const count = document.querySelector("#filter-count");
 
-function updateprojects() {
+function updateProjects() {
   const ticked = [...filter.querySelectorAll("input:checked")].map(
     (input) => input.value,
   );
@@ -10,12 +10,12 @@ function updateprojects() {
 
   projects.forEach((project) => {
     const match =
-      ticked.leanght === 0 || ticked.includes(project.dataset.category);
+      ticked.length === 0 || ticked.includes(project.dataset.category);
     project.hidden = !match;
     if (match) shown++;
   });
 
-  count.textContent = "Showing ${shown} of ${projects.length} projects";
+  count.textContent = `Showing ${shown} of ${projects.length} projects`;
 }
 
 filter.addEventListener("change", updateProjects);
