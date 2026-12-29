@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio: [Insert Name Here]</title>
     <script src="script.js" type="module"></script>
+    <script scr="filter.js" type="module"></script>
     <!-- Optional: Link to a CSS file if desired -->
     <link rel="stylesheet" href="style.css" />
     <link id="color-theme" rel="stylesheet" href="." />
@@ -37,6 +38,121 @@
     </header>
 
     <main id="main">
+      <!--projects section-->
+      <section id="projects">
+        <h2>My projects</h2>
+
+        <!--project filters-->
+        <fieldset class="project-filters">
+          <legend>Filter by prototyping method</legend>
+
+          <div class="chips">
+            <input
+              class="chip-input"
+              type="checkbox"
+              id="filter-paper"
+              value="paper-replica"
+            />
+            <label class="chip" for="filter-paper">
+              <svg
+                class="icon icon-check"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Paper replica
+            </label>
+
+            <input
+              class="chip-input"
+              type="checkbox"
+              id="filter-3d"
+              value="3d-printing"
+            />
+            <label class="chip" for="filter-3d">
+              <svg
+                class="icon icon-check"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              3D printing
+            </label>
+
+            <input
+              class="chip-input"
+              type="checkbox"
+              id="filter-laser"
+              value="laser-cutting"
+            />
+            <label class="chip" for="filter-laser">
+              <svg
+                class="icon icon-check"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Laser cutting
+            </label>
+
+            <input
+              class="chip-input"
+              type="checkbox"
+              id="filter-physical"
+              value="physical-computing"
+            />
+            <label class="chip" for="filter-physical">
+              <svg
+                class="icon icon-check"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              Physical computing
+            </label>
+          </div>
+        </fieldset>
+
+        <p id="filter-count" role="status"></p>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="paper-replica">
+            <h3>paper replica</h3>
+            <p>Prototyping</p>
+          </article>
+
+          <article class="project-card" data-category="3d-printing">
+            <h3>3D printing</h3>
+            <p>Prototyping</p>
+          </article>
+
+          <article class="project-card" data-category="laser-cutting">
+            <h3>Laser cutting</h3>
+            <p>Prototyping</p>
+          </article>
+
+          <article class="project-card" data-category="physical-computing">
+            <h3>physical Computing</h3>
+            <p>Prototyping</p>
+          </article>
+        </div>
+      </section>
       <!-- Blog Post 1 -->
       <article>
         <h2>Title of the First Blog Post</h2>
@@ -55,11 +171,11 @@
             src="https://picsum.photos/seed/portfolio/600/400"
             alt="Placeholder image for the portfolio"
           />
-          <figcaption>Figure 1. Example image for the portoflio.</figcaption>
+          <figcaption>Portfolio</figcaption>
         </figure>
 
         <blockquote>
-          <p>Design is not just what it looks like. design is hot it works.</p>
+          <p>Design is how it works</p>
         </blockquote>
         <section>
           <h3>Main Content Section</h3>
@@ -72,7 +188,7 @@
         </section>
         <!-- Optional: Comments section -->
         <section aria-label="Comments">
-          <h4>Comments</h4>
+          <h3>Comments</h3>
           <p>Comment 1: Great post!</p>
         </section>
       </article>
@@ -88,7 +204,7 @@
       <!--Contact form-->
       <section id="contact">
         <h2>Contact Me</h2>
-        <p>Do you have a question? Send me a massage!</p>
+        <p>Send me a message!</p>
 
         <form
           id="contact-form"
@@ -109,14 +225,27 @@
               required
               aria-describedby="email-help"
             />
-            <small id="emial-help"> Enter a valid email address. </small>
+            <small id="email-help"> Enter a valid email address. </small>
           </div>
 
           <div class="form-field">
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="5" required></textarea>
           </div>
-          <button type="submit">Send meesage</button>
+          <button type="submit">
+            <svg
+              class="icon"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="m22 2-7 20-4-9-9-4Z" />
+              <path d="M22 2 11 13" />
+            </svg>
+            Send message
+          </button>
         </form>
       </section>
     </main>

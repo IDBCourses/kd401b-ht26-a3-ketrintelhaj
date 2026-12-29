@@ -1,35 +1,45 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
 :root {
-  /* primary- green*/
-  --color-primary-200: #f0f5f3;
-  --color-primary-300: #dce8e4;
-  --color-primary-400: #c2d6d0;
-  --color-primary-500: #a5beb6;
-  --color-primary-600: #7f9c96;
-  --color-primary-700: #607b75;
-  --color-primary-800: #405a54;
+  /* primary*/
+  --color-primary-200: #f1e9d7;
+  --color-primary-400: #e8d9c2;
+  --color-primary-600: #d8c3a5;
 
-  --color-accent-200: #fcf2f8;
-  --color-accent-300: #f7e4ef;
-  --color-accent-400: #f0d3e6;
-  --color-accent-500: #e8c7de;
-  --color-accent-600: #d69dbf;
-  --color-accent-700: #b66f99;
-  --color-accent-800: #8c456d;
+  --color-accent-200: #a34b42;
+  --color-accent-400: #762d32;
+  --color-accent-600: #54283d;
 
   --color-neutral-200: #ffffff;
-  --color-neutral-300: #f8f6f4;
-  --color-neutral-400: #eae6e4;
-  --color-neutral-500: #d5cfd0;
-  --color-neutral-600: #b0a9ae;
-  --color-neutral-700: #827b85;
-  --color-neutral-800: #585563;
+  --color-neutral-400: #67545a;
+  --color-neutral-800: #7a113b;
 
   /* Main colours - Light mode */
-  --color-bg: var(--color-neutral-200);
+  --color-bg: var(--color-primary-200);
   --color-text: var(--color-neutral-800);
-  --color-heading: var(--color-primary-800);
-  --color-accent: var(--color-accent-800);
+  --color-heading: var(--color-neutral-800);
+  --color-accent: var(--color-accent-600);
+  --color-surface: #ffffff;
+
+  /* H1 */
+  --font-h1: "Playfair Display", serif;
+  --size-h1: 2.5rem;
+  --weight-h1: 600;
+  --line-h1: 1.2;
+  --spacing-h1: 0;
+
+  /* H2 */
+  --font-h2: "Playfair Display", serif;
+  --size-h2: 2rem;
+  --weight-h2: 600;
+  --line-h2: 1.3;
+  --spacing-h2: 0;
+
+  /* H3 */
+  --font-h3: "Playfair Display", serif;
+  --size-h3: 1.5rem;
+  --weight-h3: 500;
+  --line-h3: 1.4;
+  --spacing-h3: 0;
 
   /* Body */
   --font-body: "Inter", sans-serif;
@@ -44,6 +54,13 @@
   --weight-caption: 400;
   --line-caption: 1.4;
   --spacing-caption: 0.1rem;
+}
+
+/* Box model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
@@ -68,7 +85,7 @@ h2 {
   font-family: var(--font-h2);
   font-size: var(--size-h2);
   font-weight: var(--weight-h2);
-  line-height: var(--height-h2);
+  line-height: var(--line-h2);
   letter-spacing: var(--spacing-h2);
 }
 
@@ -76,9 +93,10 @@ h3 {
   font-family: var(--font-h3);
   font-size: var(--size-h3);
   font-weight: var(--weight-h3);
-  line-height: var(--height-h3);
+  line-height: var(--line-h3);
   letter-spacing: var(--spacing-h3);
 }
+
 h1,
 h2,
 h3 {
@@ -86,6 +104,11 @@ h3 {
 }
 a {
   color: var(--color-accent);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 figcaption {
@@ -96,24 +119,106 @@ figcaption {
   letter-spacing: var(--spacing-caption);
 }
 
-/* Box model */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+/* Icons*/
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+/* Project filter */
+.project-filters {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: none;
+}
+
+.project-filters legend {
+  margin-bottom: 0.75rem;
+  padding: 0;
+  font-weight: 600;
+}
+
+/* A row that eraps onto a new line when it runs put of room */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+/* the checkbox is hidden on screen, but still works with the keyborad and screen readers*/
+.chip-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--color-text);
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* the tick only shows on selected chip */
+.chip .icon-check {
+  display: none;
+}
+
+/* Selected: fillled and a tick, so it isn't shown by colour alone */
+.chip-input:checked + .chip {
+  background-color: var(--color-accent-600);
+  color: #ffffff;
+}
+
+.chip-input:checked + .chip .icon-check {
+  display: block;
+}
+
+.chip-input:focus-visible + .chip {
+  outline: 3px solid var(--color-text);
+  outline-offset: 3px;
+}
+
+/* Project cards */
+.project-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.project-card {
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  background-color: var(--color-primary-400);
+}
+
+.project-card h3,
+.project-card p {
+  margin: 0;
+}
+
+/* Project that don't mat h the filter */
+[hidden] {
+  display: none !important;
 }
 
 /* Contact section */
 #contact {
   margin-top: 4rem;
   padding: 2rem;
-  background-color: var(--color-primary-200);
+  background-color: var(--color-primary-400);
   border-radius: 12px;
 }
 
 /* Contact heading */
 #contact h2 {
-  color: var(--color-primary-800);
+  color: var(--color-neutral-800);
 }
 
 /* Contact-form */
@@ -134,7 +239,7 @@ figcaption {
 /* Labels */
 .form-field label {
   font-weight: 600;
-  color: var(--color-primary-800);
+  color: var(--color-neutral-800);
 }
 
 /* inputs and textarea */
@@ -142,24 +247,28 @@ figcaption {
 .form-field textarea {
   width: 100%;
   padding: 0.8rem;
-  border: 1px solid var(--color-primary-700);
+  border: 1px solid var(--color-text);
   border-radius: 6px;
-  background-color: #ffffff;
-  color: #333333;
+  background-color: var(--color-surface);
+  color: var(--color-neutral-800);
   font: inherit;
 }
 /* helper Text */
 .form-field small {
-  color: var(--color-primary-800);
+  color: var(--color-text);
   font-size: 0.85rem;
 }
 
 /* Send button */
 #contact-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
   padding: 0.9rem 1.5rem;
-  border: 2px solid var(--color-primary-800);
+  border: 2px solid var(--color-accent-600);
   border-radius: 6px;
-  background-color: var(--color-primary-800);
+  background-color: var(--color-accent-600);
   color: #ffffff;
   font: inherit;
   font-weight: 600;
@@ -168,14 +277,14 @@ figcaption {
 
 /* Button hover */
 #contact-form button:hover {
-  background-color: var(--color-accent-800);
-  border-color: var(--color-accent-800);
+  background-color: var(--color-accent-400);
+  border-color: var(--color-accent-400);
 }
 
 /* Keyboard focus */
 #contact-form input:focus,
 #contact-form textarea:focus,
 #contact-form button:focus-visible {
-  outline: 3px solid var(--color-accent-800);
+  outline: 3px solid var(--color-text);
   outline-offset: 3px;
 }

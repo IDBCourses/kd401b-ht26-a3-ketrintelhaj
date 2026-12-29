@@ -21,4 +21,3 @@ readingButton.addEventListener("click", function () {
     readingStylesheet.setAttribute("href", ".");
   }
 });
-x;
