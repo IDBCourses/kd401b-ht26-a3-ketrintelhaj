@@ -11,13 +11,12 @@ themeToggle.addEventListener("click", function () {
 
 const readingButton = document.getElementById("reading-toggle");
 const readingStylesheet = document.getElementById("reading-stylesheet");
-
 readingButton.addEventListener("click", function () {
   if (readingStylesheet.getAttribute("href") === ".") {
-    readingButton.textContent = "Reading mode";
     readingStylesheet.setAttribute("href", "reading-mode.css");
-  } else {
     readingButton.textContent = "Normal mode";
+  } else {
     readingStylesheet.setAttribute("href", ".");
+    readingButton.textContent = "Reading mode";
   }
 });
