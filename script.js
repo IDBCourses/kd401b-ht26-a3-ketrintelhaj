@@ -11,6 +11,7 @@ themeToggle.addEventListener("click", function () {
 
 const readingButton = document.getElementById("reading-toggle");
 const readingStylesheet = document.getElementById("reading-stylesheet");
+
 readingButton.addEventListener("click", function () {
   if (readingStylesheet.getAttribute("href") === ".") {
     readingStylesheet.setAttribute("href", "reading-mode.css");
